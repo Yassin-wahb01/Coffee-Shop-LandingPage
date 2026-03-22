@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew & Co.</title>
+    <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+ 
+ 
+<div class="header-container">
+    
+    <header class="py-3 layout">
+    <div class="d-flex justify-content-between align-items-center">
+ 
+        <a href="#">Brew & Co</a>
+ 
+     
+        <nav class="d-none d-md-flex gap-3 align-items-center">
+            <a href="#menu" class="text-decoration-none" data-en="Menu" data-ar="القائمة">Menu</a>
+            <a href="#" class="text-decoration-none" data-en="About" data-ar="عن المحل">About</a>
+            <a href="#contact" class="text-decoration-none" data-en="Contact" data-ar="تواصل معنا">Contact</a>
+            <button class="btn px-4 py-2 rounded-pill text-white" style="background-color: #634836;" data-en="Order Now" data-ar="اطلب الآن">Order Now</button>
+            <!-- Language Toggle Button -->
+            <button id="lang-toggle" class="lang-toggle-btn" onclick="toggleLanguage()">
+                <span class="lang-icon">🌐</span>
+                <span id="lang-label">عربي</span>
+            </button>
+        </nav>
+ 
+       
+        <div class="d-md-none d-flex align-items-center gap-2">
+            <!-- Mobile Language Toggle -->
+            <button id="lang-toggle-mobile" class="lang-toggle-btn" onclick="toggleLanguage()">
+                <span class="lang-icon">🌐</span>
+                <span id="lang-label-mobile">عربي</span>
+            </button>
+            <button id="toggle-btn" style="background: transparent; border: none;">
+                <img src="./pics/Toggle menu.png" alt="toggle img" id="toggle-icon" style="width: 25px; height: 25px;">
+            </button>
+        </div>
+ 
+    </div>
+ 
+ 
+    <nav id="mobile-menu" class="d-none flex-column">
+        <a href="#menu" data-en="Menu" data-ar="القائمة">Menu</a>
+        <a href="#" data-en="About" data-ar="عن المحل">About</a>
+        <a href="#contact" data-en="Contact" data-ar="تواصل معنا">Contact</a>
+        <button data-en="Order Now" data-ar="اطلب الآن">Order Now</button>
+    </nav>
+ 
+</header>
+ 
+ 
+</div>
+    <main>
+ 
+        <!-- Hero Section -->
+ 
+<section class="hero-section layout">
+ 
+    <div class="layer">
+ 
+        <div class="text-container row align-items-center">
+ 
+            <div class="layout">
+            
+        <div class="display-heading mb-3"
+             data-en="Crafted with Passion, Served with Love"
+             data-ar="مصنوع بشغف، يُقدَّم بمحبة">
+            Crafted with Passion, Served with Love
+        </div>
+        <div class="fs-4 display-paragraph mb-4"
+             data-en="Every cup tells a story. Discover our handcrafted beverages made from the finest beans, roasted to perfection."
+             data-ar="كل كوب يحكي قصة. اكتشف مشروباتنا المصنوعة يدوياً من أجود حبوب البن المحمص على أكمل وجه.">
+            Every cup tells a story. Discover our handcrafted beverages made from the finest beans, roasted to perfection.
+        </div>
+        <div class="buttons-container">
+            <button class="order-button mb-3" data-en="Order Now" data-ar="اطلب الآن">Order Now</button>
+            <button class="view-button" data-en="View Menu" data-ar="عرض القائمة">View Menu</button>
+        </div>
+ 
+            
+        </div>
+ 
+        
+    </div>
+    </div>
+ 
+</section>
+ 
+<!-- Favorites Section -->
+<section class="mt-3 layout">
+ 
+    <div id="menu"></div>
+    
+        <div class="fs-1 text-center" style="font-weight: 700;"
+             data-en="Our Favorites" data-ar="المفضلة لدينا">Our Favorites</div>
+        <div class="fs-5 text-center mb-5" style="color: #7E7067;"
+             data-en="Handpicked selections from our menu, loved by our community."
+             data-ar="تشكيلة مختارة بعناية من قائمتنا، يعشقها زبائننا.">
+            Handpicked selections from our menu, loved by our community.
+        </div>
+        
+        <div class="container">
+            <div class="row">
+ 
+                <div class="col-12 col-md-6 col-lg-4 mb-5 drink-card">
+    <div class="card border-0 rounded-3 overflow-hidden">
+        <img src="./pics/coffee-latte.jpg" alt="latte" class="card-img-top">
+        <div class="card-body bg-white">
+            <div class="d-flex justify-content-between mb-2">
+                <span class="card-title fw-bold" data-en="Classic Latte" data-ar="لاتيه كلاسيك">Classic Latte</span>
+                <span class="card-price">$5.50</span>
+            </div>
+            <p class="card-text"
+               data-en="Smooth espresso meets velvety steamed milk, topped with delicate latte art."
+               data-ar="إسبريسو ناعم مع حليب مبخر كالمخمل، مزيّن بفن اللاتيه الرفيع.">
+               Smooth espresso meets velvety steamed milk, topped with delicate latte art.
+            </p>
+        </div>
+    </div>
+</div>
+ 
+ 
+       <div class="col-12 col-md-6 col-lg-4 mb-5 drink-card">
+    <div class="card border-0 rounded-3 overflow-hidden">
+        <img src="./pics/coffee-espresso.jpg" alt="espresso" class="card-img-top">
+        <div class="card-body bg-white">
+            <div class="d-flex justify-content-between mb-2">
+                <span class="card-title fw-bold" data-en="Single Origin Espresso" data-ar="إسبريسو أحادي المصدر">Single Origin Espresso</span>
+                <span class="card-price">$4.00</span>
+            </div>
+            <p class="card-text"
+               data-en="Bold and rich, our signature espresso with a beautiful golden crema."
+               data-ar="قوي وغني، إسبريسونا المميز مع كريما ذهبية جميلة.">
+               Bold and rich, our signature espresso with a beautiful golden crema.
+            </p>
+        </div>
+    </div>
+</div>
+ 
+ 
+       <div class="col-12 col-md-6 col-lg-4 mb-5 drink-card">
+    <div class="card border-0 rounded-3 overflow-hidden">
+        <img src="./pics/coffee-iced.jpg" alt="iced coffee" class="card-img-top">
+        <div class="card-body bg-white">
+            <div class="d-flex justify-content-between mb-2">
+                <span class="card-title fw-bold" data-en="Iced Caramel Brew" data-ar="قهوة كراميل مثلجة">Iced Caramel Brew</span>
+                <span class="card-price">$6.00</span>
+            </div>
+            <p class="card-text"
+               data-en="Cold brewed coffee with house-made caramel and creamy oat milk over ice."
+               data-ar="قهوة كولد برو مع كراميل منزلي وحليب الشوفان الكريمي على الثلج.">
+               Cold brewed coffee with house-made caramel and creamy oat milk over ice.
+            </p>
+        </div>
+    </div>
+</div>
+ 
+            </div>
+        
+        </div>
+ 
+</section>
+ 
+ 
+    </main>
+ 
+    <!-- footer -->
+ 
+ 
+    <footer>
+        <div id="contact"></div>
+ 
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-4 my-5">
+                    <div class="h2 mb-2">Brew & Co.</div>
+                    <div class="p divp"
+                         data-en="Crafting exceptional coffee experiences since 2018. Every cup is a journey worth savoring."
+                         data-ar="نصنع تجارب قهوة استثنائية منذ 2018. كل كوب رحلة تستحق التذوق.">
+                        Crafting exceptional coffee experiences since 2018. Every cup is a journey worth savoring.
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 mt-md-5 mb-4">
+                    <div class="h4 mb-2" data-en="Opening Hours" data-ar="ساعات العمل">Opening Hours</div>
+                    <div class="p" data-en="Mon – Fri: 7:00 AM – 8:00 PM" data-ar="الإثنين – الجمعة: ٧ص – ٨م">Mon – Fri: 7:00 AM – 8:00 PM</div>
+                    <div class="p" data-en="Saturday: 8:00 AM – 9:00 PM" data-ar="السبت: ٨ص – ٩م">Saturday: 8:00 AM – 9:00 PM</div>
+                    <div class="p" data-en="Sunday: 9:00 AM – 6:00 PM" data-ar="الأحد: ٩ص – ٦م">Sunday: 9:00 AM – 6:00 PM</div>
+                </div>
+ 
+                <div class="col-12 col-md-4 mt-md-5 mb-4">
+                    <div class="h4 mb-2" data-en="Visit Us" data-ar="زورونا">Visit Us</div>
+                    <div class="p" data-en="123 Roast Street" data-ar="١٢٣ شارع التحميص">123 Roast Street</div>
+                    <div class="p" data-en="Coffee District, CA 90210" data-ar="حي القهوة، CA 90210">Coffee District, CA 90210</div>
+                    <div class="p">hello@brewandco.com</div>
+                </div>
+            </div>
+        </div>
+ 
+        <div class="p text-center mt-5 copy-right layout pt-3 pb-5"
+             data-en="© 2026 Brew & Co. All rights reserved."
+             data-ar="© 2026 Brew & Co. جميع الحقوق محفوظة.">
+            © 2026 Brew & Co. All rights reserved.
+        </div>
+ 
+    </footer>
+    
+ 
+    <script src="./index.js"></script>
+</body>
+</html>
+ 
